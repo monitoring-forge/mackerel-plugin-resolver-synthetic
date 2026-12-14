@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/mackerelio/go-mackerel-plugin v0.1.6
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	golang.org/x/text v0.44.0
 )
 
@@ -20,5 +20,5 @@ require (
 	github.com/monitoring-forge/flagrun v0.0.11
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
