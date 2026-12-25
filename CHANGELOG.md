@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.7...v0.0.8) - 2026-12-25
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/42
+
 ## [v0.0.7](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.6...v0.0.7) - 2026-12-22
 
 - ci: bump Songmu/tagpr from 1.21.1 to 1.21.2 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/26
