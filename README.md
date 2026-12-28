@@ -55,3 +55,13 @@ command = "mackerel-plugin-resolver-synthetic --hostname 8.8.8.8 --hostname 8.8.
 
 [MIT License](LICENSE)
 ```
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify mackerel-plugin-resolver-synthetic_linux_amd64.zip --repo monitoring-forge/mackerel-plugin-resolver-synthetic
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
