@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.7...v0.0.8) - 2026-12-29
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/42
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/44
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/46
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/45
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/47
+
 ## [v0.0.7](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.6...v0.0.7) - 2026-12-22
 
 - ci: bump Songmu/tagpr from 1.21.1 to 1.21.2 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/26
