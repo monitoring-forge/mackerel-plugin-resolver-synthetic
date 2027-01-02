@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.9](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.8...v0.0.9) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/48
+
 ## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/compare/v0.0.7...v0.0.8) - 2026-12-29
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-resolver-synthetic/pull/42
